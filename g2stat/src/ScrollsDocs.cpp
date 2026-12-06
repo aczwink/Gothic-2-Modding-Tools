@@ -64,12 +64,12 @@ bool CreateScrollsDoc(CAnalyzer &refAnalyzer, CString outputPath)
 
 			//damage
 			file << "<td>";
-			file << "<font color=\"red\">TODO</font>";
+			file << "<font color=\"red\">FIXME</font>";
 			file << "</td>";
 
 			//mana cost
 			file << "<td>";
-			file << "<font color=\"red\">TODO</font>";
+			file << "<font color=\"red\">FIXME</font>";
 			file << "</td>";
 			
 			//receivable

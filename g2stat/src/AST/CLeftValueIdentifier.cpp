@@ -206,7 +206,7 @@ CType CLeftValueIdentifier::GetType() const
 	case IDENTIFIERTYPE_INSTANCE:
 	case IDENTIFIERTYPE_SLF:
 		if(!this->pInstance->GetClass())
-			return CType(CString()); //TODO: SHIT!
+			return CType(CString()); //FIXME: SHIT!
 		return CType(this->pInstance->GetClass()->GetName());
 	case IDENTIFIERTYPE_LOCALVARIABLE:
 		{
